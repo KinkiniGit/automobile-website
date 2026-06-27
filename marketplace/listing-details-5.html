@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoVerse |Nissan GTR R35</title>
+    <link rel="stylesheet" href="../css/style.css" />
+
+    <style>
+      .detail-wrapper {
+        width: 90%;
+        max-width: 1100px;
+        margin: auto;
+        padding: 40px 0;
+      }
+
+      .detail-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        align-items: start;
+        margin-top: 40px;
+      }
+
+      .detail-image img {
+        width: 100%;
+        border-radius: 10px;
+      }
+
+      .box {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .price {
+        font-size: 24px;
+        color: #fca311;
+        font-weight: bold;
+        margin: 10px 0;
+      }
+
+      .btn-full {
+        width: 100%;
+        display: block;
+        text-align: center;
+        margin-top: 15px;
+      }
+
+      @media (max-width: 768px) {
+        .detail-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header>
+      <a href="../index.html" class="logo">AutoVerse</a>
+
+      <nav>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../marketplace.html">Marketplace</a></li>
+          <li><a href="../vehicle-library.html">Vehicle Library</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="detail-wrapper">
+        <h2>Nissan GTR R35</h2>
+
+        <div class="detail-grid">
+          <!-- IMAGE -->
+          <div class="detail-image">
+            <img src="../assets/Nissan.jpeg" alt="Nissan GTR R35" />
+          </div>
+
+          <!-- INFO -->
+          <div class="box">
+            <h3>Vehicle Details</h3>
+
+            <p class="price">$18,000</p>
+
+            <p><strong>Year:</strong> 2021</p>
+            <p><strong>Mileage:</strong> 40,000 km</p>
+            <p><strong>Fuel:</strong> Petrol</p>
+            <p><strong>Transmission:</strong> Automatic</p>
+            <p><strong>Location:</strong> Colombo</p>
+
+            <hr style="margin: 15px 0" />
+
+            <h3>Seller Info</h3>
+
+            <p><strong>Name:</strong> John Silva</p>
+            <p><strong>Phone:</strong> +94 77 123 4567</p>
+            <p><strong>Email:</strong> john@email.com</p>
+
+            <a href="../contact.html" class="btn btn-full">Contact Seller</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <h2>AutoVerse</h2>
+      <p>Explore • Compare • Buy Vehicles</p>
+      <p>&copy; 2026 AutoVerse. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
